@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T16:00:00.442Z",
+  "generatedAt": "2027-01-02T16:10:00.790Z",
   "rolloverRiskSlugs": [
     "woot-lc-moncoeur-8oz-20270102-le-creuset-mon-coeur-mini-cocotte-white-with-hearts-8-oz",
     "ulta-saturday-77001041-20261231-saturday-skin-rub-a-dub-refining-peel-gel-exfoliator-2-5-oz",
@@ -1170,6 +1170,26 @@
       "feedStatus": "active"
     },
     {
+      "slug": "b086ksdtq4-hanes-men-s-boxer-soft-breathable-cotton-comfortflex-waistba",
+      "asin": "B086KSDTQ4",
+      "title": "Hanes Men's Boxer Soft Breathable Cotton ComfortFlex Waistband, Multipack Brief Underwear, 6 Pack - Black/Gray, Large at Amazon Men’s Clothing store",
+      "url": "https://www.amazon.com/dp/B086KSDTQ4?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Appliances",
+      "ts": "2027-01-02T16:00:56.285Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81cd4aNVNhL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
       "slug": "b00hhoxqxu-orolay-women-s-thickened-down-jacket-beige-xx-large-clothing",
       "asin": "B00HHOXQXU",
       "title": "Orolay Women's Thickened Down Jacket Beige XX-Large : Clothing, Shoes & Jewelry",
@@ -1463,11 +1483,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/91YrLTBnMcL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8130,22 +8146,6 @@
       "ts": "2026-12-26T12:20:19.473Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/41I8AN0RAgL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0c3gl93h8-stanley-quencher-h2-0-flow-state-tumbler-30-oz-orchid-soft-m",
-      "asin": "B0C3GL93H8",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Orchid Soft Matte | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0C3GL93H8?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-12-26T12:00:28.215Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51Xxoab0AKL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -40711,6 +40711,16 @@
       "category": "Grocery & Food",
       "ts": "2026-12-26T11:20:42.630Z",
       "archivedAt": "2027-01-02T15:30:01.545Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0c3gl93h8-stanley-quencher-h2-0-flow-state-tumbler-30-oz-orchid-soft-m",
+      "asin": "B0C3GL93H8",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Orchid Soft Matte | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0C3GL93H8?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-26T12:00:28.215Z",
+      "archivedAt": "2027-01-02T16:10:00.790Z",
       "status": "archived"
     }
   ]
