@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T18:00:02.072Z",
+  "generatedAt": "2027-01-02T18:10:01.865Z",
   "rolloverRiskSlugs": [
     "woot-lc-moncoeur-8oz-20270102-le-creuset-mon-coeur-mini-cocotte-white-with-hearts-8-oz",
     "ulta-saturday-77001041-20261231-saturday-skin-rub-a-dub-refining-peel-gel-exfoliator-2-5-oz",
@@ -1170,6 +1170,26 @@
       "feedStatus": "active"
     },
     {
+      "slug": "b081t7n948-pulidiki-car-cleaning-gel-car-clean-putty-universal-car-inte",
+      "asin": "B081T7N948",
+      "title": "PULIDIKI Car Cleaning Gel Car Clean Putty, Universal Car Interior Cleaner | Cleaning Kit Supplies, Car Cleaner Slime, Auto Detailing Tools Car Accessories, Dust Remover Gifts for Men Women",
+      "url": "https://www.amazon.com/dp/B081T7N948?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Sports",
+      "ts": "2027-01-02T18:01:06.781Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71WpCXsPbML.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
       "slug": "b07hml1bt5-doona-car-seat-stroller-nitro-black",
       "asin": "B07HML1BT5",
       "title": "Doona + Car Seat & Stroller, Nitro Black",
@@ -1483,11 +1503,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/611DjYhflAL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8134,22 +8150,6 @@
       "ts": "2026-12-26T14:00:47.805Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81XikJ7cLIL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0h1yr4xsz-muddy-mat-super-water-absorbent-door-mat-indoor-microfiber-q",
-      "asin": "B0H1YR4XSZ",
-      "title": "Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfiber Quick Dry Chenille Entryway Rug, Slip Resistant Front Door Mat, Indoor Mats for Entryway, Machine Washable Pet Rug, Black 2ft x 4ft",
-      "url": "https://www.amazon.com/dp/B0H1YR4XSZ?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-12-26T13:40:31.388Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71a92FzLhML.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -40755,6 +40755,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-12-26T13:20:35.666Z",
       "archivedAt": "2027-01-02T17:30:01.908Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0h1yr4xsz-muddy-mat-super-water-absorbent-door-mat-indoor-microfiber-q",
+      "asin": "B0H1YR4XSZ",
+      "title": "Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfiber Quick Dry Chenille Entryway Rug, Slip Resistant Front Door Mat, Indoor Mats for Entryway, Machine Washable Pet Rug, Black 2ft x 4ft",
+      "url": "https://www.amazon.com/dp/B0H1YR4XSZ?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-12-26T13:40:31.388Z",
+      "archivedAt": "2027-01-02T18:10:01.865Z",
       "status": "archived"
     }
   ]
