@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T19:00:01.946Z",
+  "generatedAt": "2027-01-02T19:10:02.200Z",
   "rolloverRiskSlugs": [
     "woot-lc-moncoeur-8oz-20270102-le-creuset-mon-coeur-mini-cocotte-white-with-hearts-8-oz",
     "ulta-saturday-77001041-20261231-saturday-skin-rub-a-dub-refining-peel-gel-exfoliator-2-5-oz",
@@ -1170,6 +1170,26 @@
       "feedStatus": "active"
     },
     {
+      "slug": "b0flqdcr7x-wahoo-kickr-core-2-smart-bike-trainer-with-zwift-cog-and-cli",
+      "asin": "B0FLQDCR7X",
+      "title": "Wahoo KICKR CORE 2 Smart Bike Trainer with Zwift Cog and Click Shifting | Direct Drive Indoor Bike Trainer • Zwift Cog Pre-Installed • Zwift Click Shifter • Fits 8 to 13 Speed Bikes • 1800W • Wi-Fi : Sports & Outdoors",
+      "url": "https://www.amazon.com/dp/B0FLQDCR7X?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Other",
+      "ts": "2027-01-02T19:01:13.897Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51LVUzR-SZL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
       "slug": "b0cj2sb7nt-cordless-drill-tool-kit-set-20v-power-drill-tool-box-with-ba",
       "asin": "B0CJ2SB7NT",
       "title": "Cordless Drill Tool Kit Set: 20V Power Drill Tool Box with Battery Electric Drill Driver for Men Home Hand Repair Basic Toolbox Tools Sets Drills Case : Tools & Home Improvement",
@@ -1483,11 +1503,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51LAEwChy-L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8134,22 +8150,6 @@
       "ts": "2026-12-26T14:40:21.042Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/514aYTw7P7L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b00495q5ow-listerine-total-care-anticavity-mouthwash-intense-mint-33-8-",
-      "asin": "B00495Q5OW",
-      "title": "\udecd️Listerine Total Care Anticavity Mouthwash, Intense Mint, 33.8 fl. oz/1L | Fluoride Mouthwash, 6 Benefits in 1 Oral Rin",
-      "url": "https://www.amazon.com/dp/B00495Q5OW/ref=cmswrasglapigli47Q4YZYD0M1W6WTKQB7V?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Personal Care",
-      "ts": "2026-12-26T14:20:19.056Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71xPeg1Q7FL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -40765,6 +40765,16 @@
       "category": "Other",
       "ts": "2026-12-26T14:00:47.805Z",
       "archivedAt": "2027-01-02T18:50:01.678Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b00495q5ow-listerine-total-care-anticavity-mouthwash-intense-mint-33-8-",
+      "asin": "B00495Q5OW",
+      "title": "\udecd️Listerine Total Care Anticavity Mouthwash, Intense Mint, 33.8 fl. oz/1L | Fluoride Mouthwash, 6 Benefits in 1 Oral Rin",
+      "url": "https://www.amazon.com/dp/B00495Q5OW/ref=cmswrasglapigli47Q4YZYD0M1W6WTKQB7V?tag=noya0b-20",
+      "category": "Personal Care",
+      "ts": "2026-12-26T14:20:19.056Z",
+      "archivedAt": "2027-01-02T19:10:02.200Z",
       "status": "archived"
     }
   ]
