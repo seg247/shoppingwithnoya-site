@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T19:40:01.775Z",
+  "generatedAt": "2027-01-02T19:50:02.256Z",
   "rolloverRiskSlugs": [
     "woot-lc-moncoeur-8oz-20270102-le-creuset-mon-coeur-mini-cocotte-white-with-hearts-8-oz",
     "ulta-saturday-77001041-20261231-saturday-skin-rub-a-dub-refining-peel-gel-exfoliator-2-5-oz",
@@ -1170,6 +1170,26 @@
       "feedStatus": "active"
     },
     {
+      "slug": "b0dq8d2wk9-auto-clicker-with-2-heads-50-clicks-sec-adjustable-for-ios-a",
+      "asin": "B0DQ8D2WK9",
+      "title": "Auto Clicker with 2 Heads – 50 Clicks/Sec, Adjustable for iOS & Android | Two Heads. Zero Fatigue. 50 Clicks/Sec, Undetectable Physical Tapper. Dominate Games, Boost Likes, Claim Rewards.",
+      "url": "https://www.amazon.com/dp/B0DQ8D2WK9?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Pet Supplies",
+      "ts": "2027-01-02T19:40:58.128Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/714OBSAikcL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
       "slug": "b0flqdcr7x-wahoo-kickr-core-2-smart-bike-trainer-with-zwift-cog-and-cli",
       "asin": "B0FLQDCR7X",
       "title": "Wahoo KICKR CORE 2 Smart Bike Trainer with Zwift Cog and Click Shifting | Direct Drive Indoor Bike Trainer • Zwift Cog Pre-Installed • Zwift Click Shifter • Fits 8 to 13 Speed Bikes • 1800W • Wi-Fi : Sports & Outdoors",
@@ -1443,11 +1463,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/513bRyxn6ML.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8126,22 +8142,6 @@
       "ts": "2026-12-26T15:00:40.138Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/512Bj+eqStL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0crmy5bmk-stanley-quencher-h2-0-flow-state-tumbler-30-oz-mist-handle-a",
-      "asin": "B0CRMY5BMK",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Mist | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0CRMY5BMK?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-12-26T14:40:21.042Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/514aYTw7P7L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -40767,6 +40767,16 @@
       "category": "Personal Care",
       "ts": "2026-12-26T14:20:19.056Z",
       "archivedAt": "2027-01-02T19:10:02.200Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0crmy5bmk-stanley-quencher-h2-0-flow-state-tumbler-30-oz-mist-handle-a",
+      "asin": "B0CRMY5BMK",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Mist | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0CRMY5BMK?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-26T14:40:21.042Z",
+      "archivedAt": "2027-01-02T19:50:02.256Z",
       "status": "archived"
     }
   ]
