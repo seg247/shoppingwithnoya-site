@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T19:20:01.633Z",
+  "generatedAt": "2027-01-02T19:30:01.970Z",
   "rolloverRiskSlugs": [
     "woot-lc-moncoeur-8oz-20270102-le-creuset-mon-coeur-mini-cocotte-white-with-hearts-8-oz",
     "ulta-saturday-77001041-20261231-saturday-skin-rub-a-dub-refining-peel-gel-exfoliator-2-5-oz",
@@ -1463,11 +1463,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71nXi9EagDL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -1483,11 +1479,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71GhDHqOwNL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
