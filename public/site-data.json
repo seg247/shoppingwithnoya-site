@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T17:00:02.071Z",
+  "generatedAt": "2027-01-02T17:10:01.638Z",
   "rolloverRiskSlugs": [
     "woot-lc-moncoeur-8oz-20270102-le-creuset-mon-coeur-mini-cocotte-white-with-hearts-8-oz",
     "ulta-saturday-77001041-20261231-saturday-skin-rub-a-dub-refining-peel-gel-exfoliator-2-5-oz",
@@ -1167,6 +1167,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0fp52xkdg-neewer-nr01-96ft-outdoor-string-lights-rgb-ic-cw-app-control",
+      "asin": "B0FP52XKDG",
+      "title": "NEEWER NR01 96ft Outdoor String Lights, RGB IC CW, App Control, Smart AI | Outside Warm White Patio Balcony Backyard Hanging Light, IP65, 30 LED Bulbs, 50+ Scenes, Compatible with Alexa Google",
+      "url": "https://www.amazon.com/dp/B0FP52XKDG?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Garden & Outdoor",
+      "ts": "2027-01-02T17:00:59.622Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71wa8yeXgSL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8130,22 +8150,6 @@
       "ts": "2026-12-26T13:20:35.666Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51LJXeeaiVL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b01n05apqy-nespresso-vertuo-coffee-pods-30-count-7-8-oz-capsules-variet",
-      "asin": "B01N05APQY",
-      "title": "\udecd️Nespresso Vertuo Coffee Pods, 30 Count, 7.8 oz | Capsules, Variety Pack, Medium and Dark Roast",
-      "url": "https://www.amazon.com/dp/B01N05APQY?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-12-26T13:00:16.098Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/715720Nw5fL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -40741,6 +40745,16 @@
       "category": "Other",
       "ts": "2026-12-26T12:41:07.545Z",
       "archivedAt": "2027-01-02T16:50:01.655Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b01n05apqy-nespresso-vertuo-coffee-pods-30-count-7-8-oz-capsules-variet",
+      "asin": "B01N05APQY",
+      "title": "\udecd️Nespresso Vertuo Coffee Pods, 30 Count, 7.8 oz | Capsules, Variety Pack, Medium and Dark Roast",
+      "url": "https://www.amazon.com/dp/B01N05APQY?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-12-26T13:00:16.098Z",
+      "archivedAt": "2027-01-02T17:10:01.638Z",
       "status": "archived"
     }
   ]
