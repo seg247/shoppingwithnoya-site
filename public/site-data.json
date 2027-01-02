@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T16:40:02.572Z",
+  "generatedAt": "2027-01-02T16:50:01.655Z",
   "rolloverRiskSlugs": [
     "woot-lc-moncoeur-8oz-20270102-le-creuset-mon-coeur-mini-cocotte-white-with-hearts-8-oz",
     "ulta-saturday-77001041-20261231-saturday-skin-rub-a-dub-refining-peel-gel-exfoliator-2-5-oz",
@@ -1170,6 +1170,26 @@
       "feedStatus": "active"
     },
     {
+      "slug": "b0bvv8bnyj-anua-heartleaf-quercetinol-pore-deep-cleansing-foam-5-07-fl-",
+      "asin": "B0BVV8BNYJ",
+      "title": "Anua Heartleaf Quercetinol Pore Deep Cleansing Foam, 5.07 fl.oz | Face wash for Pore Refining Cleanser, Hydrating Daily Cleanser for Double Cleansing, Gentle Foaming with BHA, Korean Skincare : Beauty & Personal Care",
+      "url": "https://www.amazon.com/dp/B0BVV8BNYJ?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2027-01-02T16:40:48.100Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51Kpw2r-pIL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
       "slug": "b0dxr69t3x-bloom-nutrition-energy-drink-powder-packets-strawberry-water",
       "asin": "B0DXR69T3X",
       "title": "Bloom Nutrition Energy Drink Powder Packets, Strawberry Watermelon, 10 Ct | Sugar Free Drink Mix with L-Theanine, B Vitamins & Natural Caffeine, On the Go Powder Sticks for Natural Energy, 10 Calories : Grocery & Gourmet Food",
@@ -1463,11 +1483,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71t45pSxVkL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8130,22 +8146,6 @@
       "ts": "2026-12-26T13:00:16.098Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/715720Nw5fL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b01jcyvlz2-wantdo-men-s-hooded-winter-padded-puffer-coat-puffer-jacket-",
-      "asin": "B01JCYVLZ2",
-      "title": "wantdo Men's Hooded Winter Padded Puffer Coat Puffer Jacket,Black,Large | Detachable Hood,10000mm Waterpoof,Warm and Windproof,Outdoor Work,4 Big Pockets,for Husband/Dad/Son/Teen Boy,Quilted at Amazon Men’s Clothing store",
-      "url": "https://www.amazon.com/dp/B01JCYVLZ2?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Gold Box Deal",
-      "ts": "2026-12-26T12:41:07.545Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71QYkNWpknL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -40731,6 +40731,16 @@
       "category": "Grocery & Food",
       "ts": "2026-12-26T12:20:19.473Z",
       "archivedAt": "2027-01-02T16:30:01.985Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b01jcyvlz2-wantdo-men-s-hooded-winter-padded-puffer-coat-puffer-jacket-",
+      "asin": "B01JCYVLZ2",
+      "title": "wantdo Men's Hooded Winter Padded Puffer Coat Puffer Jacket,Black,Large | Detachable Hood,10000mm Waterpoof,Warm and Windproof,Outdoor Work,4 Big Pockets,for Husband/Dad/Son/Teen Boy,Quilted at Amazon Men’s Clothing store",
+      "url": "https://www.amazon.com/dp/B01JCYVLZ2?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-12-26T12:41:07.545Z",
+      "archivedAt": "2027-01-02T16:50:01.655Z",
       "status": "archived"
     }
   ]
