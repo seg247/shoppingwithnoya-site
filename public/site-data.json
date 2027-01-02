@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T18:40:01.761Z",
+  "generatedAt": "2027-01-02T18:50:01.678Z",
   "rolloverRiskSlugs": [
     "woot-lc-moncoeur-8oz-20270102-le-creuset-mon-coeur-mini-cocotte-white-with-hearts-8-oz",
     "ulta-saturday-77001041-20261231-saturday-skin-rub-a-dub-refining-peel-gel-exfoliator-2-5-oz",
@@ -1167,6 +1167,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0cj2sb7nt-cordless-drill-tool-kit-set-20v-power-drill-tool-box-with-ba",
+      "asin": "B0CJ2SB7NT",
+      "title": "Cordless Drill Tool Kit Set: 20V Power Drill Tool Box with Battery Electric Drill Driver for Men Home Hand Repair Basic Toolbox Tools Sets Drills Case : Tools & Home Improvement",
+      "url": "https://www.amazon.com/dp/B0CJ2SB7NT?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Tools",
+      "ts": "2027-01-02T18:40:57.021Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81m60EeA0fL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8130,22 +8150,6 @@
       "ts": "2026-12-26T14:20:19.056Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71xPeg1Q7FL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0f1pkhwnx-philips-norelco-i9000-prestige-ultra-electric-shaver-white-g",
-      "asin": "B0F1PKHWNX",
-      "title": "Philips Norelco i9000 Prestige Ultra Electric Shaver, White Gold | 5 Custom Shave Modes, Beard Styling, Quick Clean Pod, Nose Trimming, -0.08mm Close Shave, Premium Travel Case : Beauty & Personal Care",
-      "url": "https://www.amazon.com/dp/B0F1PKHWNX?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Gold Box Deal",
-      "ts": "2026-12-26T14:00:47.805Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81XikJ7cLIL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -34704,16 +34708,6 @@
       "status": "archived"
     },
     {
-      "slug": "b0cj2sb7nt-cordless-drill-tool-kit-set-20v-power-drill-tool-box-with-ba",
-      "asin": "B0CJ2SB7NT",
-      "title": "Cordless Drill Tool Kit Set: 20V Power Drill Tool Box with Battery Electric Drill Driver for Men Home Hand Repair Basic Toolbox Tools Sets Drills Case : Tools & Home Improvement",
-      "url": "https://www.amazon.com/dp/B0CJ2SB7NT?tag=noya0b-20",
-      "category": "Tools",
-      "ts": "2026-12-14T06:00:36.925Z",
-      "archivedAt": "2026-12-22T23:50:01.878Z",
-      "status": "archived"
-    },
-    {
       "slug": "b0bqzchfk4-stanley-quencher-h2-0-flow-state-tumbler-40-oz-charcoal-hand",
       "asin": "B0BQZCHFK4",
       "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Charcoal | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
@@ -40761,6 +40755,16 @@
       "category": "Grocery & Food",
       "ts": "2026-12-26T13:40:31.388Z",
       "archivedAt": "2027-01-02T18:10:01.865Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0f1pkhwnx-philips-norelco-i9000-prestige-ultra-electric-shaver-white-g",
+      "asin": "B0F1PKHWNX",
+      "title": "Philips Norelco i9000 Prestige Ultra Electric Shaver, White Gold | 5 Custom Shave Modes, Beard Styling, Quick Clean Pod, Nose Trimming, -0.08mm Close Shave, Premium Travel Case : Beauty & Personal Care",
+      "url": "https://www.amazon.com/dp/B0F1PKHWNX?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-12-26T14:00:47.805Z",
+      "archivedAt": "2027-01-02T18:50:01.678Z",
       "status": "archived"
     }
   ]
